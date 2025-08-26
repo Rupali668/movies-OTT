@@ -1,0 +1,424 @@
+
+.carousel {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  margin-bottom: 0%;
+  overflow: hidden;
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s ease-in-out;
+ /* position: fixed; */
+
+
+}
+
+.carousel-btn {
+  position:fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+  margin-top: 20%;
+}
+
+.carousel-btn.left {
+  left: 20px;
+}
+
+.carousel-btn.right {
+  right: 20px;
+}
+
+.carousel-btn:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+ .navbar-brand{
+      font-family: 'Monoton', cursive;
+  font-size: 4rem;
+  color: #fdd835;
+  text-shadow: 2px 2px #000;
+ }
+ .carousel {
+  position: relative;
+  width: 100%;
+  height: 100vh;         
+  /* margin: 0; */
+  overflow: hidden;
+}
+
+.carousel-slide {
+  position: relative;
+}
+
+.carousel-image {
+  width: 100%;            
+  height: 100%;          
+  object-fit: cover;      
+  display: block;
+  position: fixed;
+}
+
+.carousel-text {
+    position: fixed;
+    bottom: 20%;
+    left: 50px;
+    color: #1a1a1a;
+    max-width: 500px;
+    padding: 20px;
+    border-radius: 10px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+    max-width: 60%;
+    background:transparent;
+    /* backdrop-filter: blur(8px);          */
+
+    padding: 15px 20px;
+    border-radius: 12px;
+    background: revert;
+    display: block;
+    max-width: 26%;
+    margin-bottom: -10%;
+   }
+
+
+.carousel-text h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+    color:white;
+    background-color: revert;
+  
+}
+
+/* Responsive Design for Carousel */
+@media (max-width: 1200px) {
+  .carousel-text {
+    left: 40px;
+    max-width: 30%;
+    padding: 15px 18px;
+  }
+  
+  .carousel-text h2 {
+    font-size: 1.8rem;
+  }
+  
+  .carousel-btn {
+    font-size: 1.8rem;
+    padding: 8px;
+    background-color: #ff6b6b;
+  }
+}
+
+@media (max-width: 992px) {
+  .carousel-text {
+    left: 30px;
+    max-width: 35%;
+    padding: 15px 16px;
+    bottom: 25%;
+  }
+  
+  .carousel-text h2 {
+    font-size: 1.6rem;
+  }
+  
+  .carousel-text p {
+    font-size: 14px;
+  }
+  
+  .carousel-btn {
+    font-size: 1.6rem;
+    padding: 8px;
+  }
+  
+  .carousel-btn.left {
+    left: 15px;
+  }
+  
+  .carousel-btn.right {
+    right: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-text {
+    left: 20px;
+    max-width: 45%;
+    padding: 12px 14px;
+    bottom: 30%;
+  }
+  
+  .carousel-text h2 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+  }
+  
+  .carousel-text p {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+  
+  .carousel-btn {
+    font-size: 1.4rem;
+    padding: 6px;
+    margin-top: 15%;
+  }
+  
+  .carousel-btn.left {
+    left: 10px;
+  }
+  
+  .carousel-btn.right {
+    right: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-text {
+    left: 15px;
+    max-width: 60%;
+    padding: 10px 12px;
+    bottom: 35%;
+  }
+  
+  .carousel-text h2 {
+    font-size: 1.2rem;
+    margin-bottom: 6px;
+  }
+  
+  .carousel-text p {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+  
+  .carousel-btn {
+    font-size: 1.2rem;
+    padding: 5px;
+    margin-top: 10%;
+  }
+  
+  .carousel-btn.left {
+    left: 8px;
+  }
+  
+  .carousel-btn.right {
+    right: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-text {
+    left: 10px;
+    max-width: 70%;
+    padding: 8px 10px;
+    bottom: 40%;
+  }
+  
+  .carousel-text h2 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+  }
+  
+  .carousel-text p {
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+  
+  .carousel-btn {
+    font-size: 1rem;
+    padding: 4px;
+    margin-top: 8%;
+  }
+  
+  .carousel-btn.left {
+    left: 5px;
+  }
+  
+  .carousel-btn.right {
+    right: 5px;
+  }
+}
+
+/* Modal Responsiveness */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+.close-btn:hover {
+  color: #000;
+}
+
+@media (max-width: 768px) {
+  .modal-content {
+    padding: 15px;
+    max-width: 95%;
+    max-height: 95%;
+  }
+  
+  .modal-content iframe {
+    height: 300px;
+  }
+}
+
+@media (max-width: 576px) {
+  .modal-content {
+    padding: 10px;
+    max-width: 98%;
+    max-height: 98%;
+  }
+  
+  .modal-content iframe {
+    height: 250px;
+  }
+  
+  .close-btn {
+    font-size: 20px;
+    top: 5px;
+    right: 5px;
+  }
+}
+
+/* Bottom Login Button Responsiveness */
+.bottom-login-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(45deg, #ee5a24, #ff6b6b);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 1000;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.bottom-login-btn:hover {
+ .trailer-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #e50914; /* Netflix red */
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+.trailer-btn:hover {
+  background: #b20710;
+}
+.trailer-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #e50914; /* Netflix red */
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+.trailer-btn:hover {
+  background: #b20710;
+}
+.trailer-btn {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: #e50914; /* Netflix red */
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+.trailer-btn:hover {
+  background: #b20710;
+}
+
+  background: linear-gradient(45deg,#ff6b6b,maroon);
+  transform: translateX(-50%) translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}
+
+@media (max-width: 768px) {
+  .bottom-login-btn {
+    bottom: 15px;
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .bottom-login-btn {
+    bottom: 10px;
+    padding: 8px 16px;
+    font-size: 13px;
+    border-radius: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bottom-login-btn {
+    bottom: 8px;
+    padding: 6px 14px;
+    font-size: 12px;
+    border-radius: 16px;
+  }
+}
+p {
+    background: transparent;
+    color: white;
+}
+
+
+
+button.carousel-btn-watch {
+  background-color: white;
+  border-radius: 10px;
+}
+

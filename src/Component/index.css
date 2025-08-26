@@ -1,0 +1,208 @@
+*{
+  background-color: lavender
+}
+.header{
+  justify-content: space-around
+  }
+.image{
+width: 100%;
+ }
+ .login{
+ text-align: center;
+   box-shadow: black;
+   box-sizing: border-box;
+  gap: 20px;
+}
+ .btn{
+ 
+  border: 2px solid black;
+  border: revert-layer;
+
+ }
+ .btn:hover{
+  cursor: reset;
+ }
+ .signup{
+  text-align: center;
+   box-shadow: black;
+   box-sizing: border-box;
+  gap: 20px;
+ }
+ .signup:hover{
+  cursor: pointer;
+ }
+ a.nav-link {
+    color: black;
+}
+a.nav-link:hover{
+color:white
+}
+div#navbarNavDropdown {
+    background: darkred;
+}
+a.nav-link {
+    background: darkred;
+}
+a.navbar-brand.fw-bold {
+    background: darkred;
+}
+.container-fluid{
+  background: darkred;
+      margin-right: -14px;
+    margin-left: 1px;
+    margin-top: 1%;
+    margin-bottom: -8px;
+      position: fixed; 
+          
+  left: 0;           
+  width: 100%;   
+  z-index: 1000;
+}
+input.form-control.me-2 {
+    border-radius: 20px;
+    background-color: white;
+    /* color: white; */
+}
+form.d-flex {
+    background-color: darkred;
+
+}
+button.btn.btn-outline-light {
+    border-radius: 19px;
+    background-color: white;
+    color :black;
+    
+}
+button.btn.btn-outline-light:hover{
+  background-color: darksalmon;
+}
+nav.navbar.navbar-expand-lg.navbar-dark.bg-dark.px-3 {
+    background-color: white;
+    margin-left: -17px;
+    margin-right: -15px;
+}
+
+
+
+
+.form-control{
+  color:white;
+}
+.Search movie{
+  color: white;
+}
+h1 {
+  
+    color: white;
+    background-color: revert-layer;
+
+}
+
+/* Responsive Design Rules */
+@media (max-width: 1200px) {
+  .container-fluid {
+    margin-right: -10px;
+    margin-left: 0;
+  }
+  
+  nav.navbar.navbar-expand-lg.navbar-dark.bg-dark.px-3 {
+    margin-left: -10px;
+    margin-right: -10px;
+  }
+}
+
+@media (max-width: 992px) {
+  .container-fluid {
+    margin-right: -5px;
+    margin-left: 0;
+  }
+  
+  nav.navbar.navbar-expand-lg.navbar-dark.bg-dark.px-3 {
+    margin-left: -5px;
+    margin-right: -5px;
+  }
+  
+  /* Adjust navbar brand size for tablets */
+  a.navbar-brand.fw-bold {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .container-fluid {
+    margin-right: 0;
+    margin-left: 0;
+    margin-top: 0.5%;
+  }
+  
+  nav.navbar.navbar-expand-lg.navbar-dark.bg-dark.px-3 {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+  
+  /* Adjust navbar brand size for mobile */
+  a.navbar-brand.fw-bold {
+    font-size: 2rem;
+  }
+  
+  /* Stack search form vertically on mobile */
+  form.d-flex {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+  
+  form.d-flex .form-control {
+    margin-right: 0 !important;
+    margin-bottom: 10px;
+  }
+  
+  /* Adjust button sizing */
+  button.btn.btn-outline-light {
+    width: 100%;
+    border-radius: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .container-fluid {
+    margin-top: 0;
+  }
+  
+  nav.navbar.navbar-expand-lg.navbar-dark.bg-dark.px-3 {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+  
+  /* Further reduce navbar brand size for small mobile */
+  a.navbar-brand.fw-bold {
+    font-size: 1.8rem;
+  }
+  
+  /* Adjust input and button sizing for small screens */
+  input.form-control.me-2 {
+    border-radius: 15px;
+    font-size: 14px;
+  }
+  
+  button.btn.btn-outline-light {
+    border-radius: 15px;
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Extra small mobile adjustments */
+  a.navbar-brand.fw-bold {
+    font-size: 1.5rem;
+  }
+  
+  .container-fluid {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    background: darkred;
+  }
+}
